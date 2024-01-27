@@ -1,8 +1,4 @@
 # Reflections
-These are my weekly reflections for my project. Each of these will include:
-* Summary of accomplishments, tasks worked on, tasks completed
-* Issues encountered and how you addressed them
-* Skills acquired or strengthened and lessons learned
-* Thoughts/ideas that may impact the next week of work on the project
-
-* **Week 2**
+These are my weekly reflections for my project. These will include a summary of accomplishments, tasks worked on, tasks completed, issues encountered and how they were addressed, skills acquired or strengthened and lessons learned, and thoughts/ideas that may impact the next week of work on the project.
+  
+**[[Week 2]]**
