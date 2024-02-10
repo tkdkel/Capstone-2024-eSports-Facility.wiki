@@ -1,3 +1,7 @@
+* [Sprint milestone](https://github.com/tkdkel/CCC-410ITS-F23/milestone/4)
+* [Project board](https://github.com/users/tkdkel/projects/3)
+* [[References]]  
+
 # Deliverable Statement
 The goal of this first sprint was to redo our project after budget cuts made our initial project not possible. This goal was updated to getting a domain set up after we decided on creating a server for the eSports facility. 
 
@@ -12,3 +16,5 @@ The goal of this first sprint was to redo our project after budget cuts made our
   * Prep Windows server
   * Install AD
   * Create test user
+
+# 
