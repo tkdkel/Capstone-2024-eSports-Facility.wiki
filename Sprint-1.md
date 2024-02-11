@@ -31,4 +31,14 @@ Originally, we thought we were going to have to build a miniature PC to host the
 As of right now (2/11), we don't have a set spot to put the PC. We were thinking of using the broadcasting room connected to the facility to hold the PC since students wouldn't have access to it. We are looking through other options and in the meantime, the PC is in its own corner in the facility. It has security in place so that it can't be tampered with past closing. 
 
 ### Set up Windows Server and Active Directory 
->Note: This part is based off of Mark's documentation, which can be found [here](https://github.com/markheadley87/Esports-Space-Setup-Guide/wiki/General-Documentation-of-the-E%E2%80%90Sports-Space-Domain-Setup). 
+>Note: This part is based on Mark's documentation, which can be found [here](https://github.com/markheadley87/Esports-Space-Setup-Guide/wiki/General-Documentation-of-the-E%E2%80%90Sports-Space-Domain-Setup). 
+
+First, we got the networking information of all of the PCs, which were thankfully all joined to the same network. This kept us from having to deal with different IPs or subnetting issues, making our task a lot easier. This meant that if we could place a server onto the same network we could start joining PCs to the domain after creation. 
+
+We got the Windows 2022 Server key from Champ Support and set up the old PC to use as a physical server. Once the PC was connected, we were able to install Windows 2022 Server on it. We ran into some issues around the USB since we kept booting it in Bios Legacy Mode instead of UEFI Mode, but we figured that out and fixed it.
+
+When we launched the computer, there was no internet. After looking at it, we found that none of the ethernet controller drivers were being recognized, showing as "Ethernet Controller" in the Unknown Devices section of Device Manager. Mark tried to figure out what was wrong with it until one of his friends helped walk him through the issue, which was due to drivers not being installed properly. 
+
+Before installing AD, we sysprepped the system similar to what we've done in our SEC/NET/SYS-480 class, which allowed us to disable automatic updates. After this, we rebooted into the main device through the user that was created during the sysprep phase. Once that was done, we opened up the Server Manager and installed DNS, DHCP, Fileshares, and AD services.
+
+From there, we created a test user. The process for this can be found in [Mark's documentation](https://github.com/markheadley87/Esports-Space-Setup-Guide/wiki/Creating-a-User). We double-checked that everything worked as intended and started setting up users for some of our friends, since they will be used as the "guinea pigs" for testing.
