@@ -1,5 +1,7 @@
 # Reflections
 These are my weekly reflections for my project. These will include a summary of accomplishments, tasks worked on, tasks completed, issues encountered and how they were addressed, skills acquired or strengthened and lessons learned, and thoughts/ideas that may impact the next week of work on the project.
-  
-**[[Week 2]]**  
-**[[Week 3]]**  
+
+<ins>Sprint 1</ins>  
+* **[[Week 2]]**  
+* **[[Week 3]]**  
+* **[[Week 4]]**
