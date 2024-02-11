@@ -1,3 +1,4 @@
+# Project Information
 * [Sprint milestone](https://github.com/tkdkel/CCC-410ITS-F23/milestone/4)
 * [Project board](https://github.com/users/tkdkel/projects/3)
 * [[References]]  
@@ -17,13 +18,17 @@ The goal of this first sprint was to redo our project after budget cuts made our
   * Install AD
   * Create test user
 
-## Completed Objectives
-### Find a New Project
+# Documentation
+### Find a New Project 
 Due to large budget cuts, we were told that we could no longer do our original project. This meant we had to very quickly figure out what we were doing and immediately start working on it. Since our original project was based around making the eSports facility management more streamlined, we stayed on that track when thinking of ideas. Mark came up with the idea of setting up a Windows server on a PC and creating a domain to put all of the computers on. That way, each student could have their own account, and the risks of settings being changed and accounts being left logged in would be obsolete. It would also make it easier for accounts to be managed. We decided on this and went forward with getting approval.
 
-### Get Approval
+### Get Approval 
+Getting approval was pretty simple. Our client okayed it as long as our advisor did as well, so Mark sent an email to Joe Eastman. We got the go-ahead, so there weren't really any issues around that. 
 
+### Find a PC 
+Originally, we thought we were going to have to build a miniature PC to host the server on. We were aiming to have it be no more than $600, which should have been an easy goal. Before we started looking at parts, Mark found an old PC that the eSports teams used before the space was upgraded a couple of years ago. This PC was more than powerful enough to run a Windows server, so we decided to use that instead of jumping through hoops just to get Champlain to give us funding. 
 
+As of right now (2/11), we don't have a set spot to put the PC. We were thinking of using the broadcasting room connected to the facility to hold the PC since students wouldn't have access to it. We are looking through other options and in the meantime, the PC is in its own corner in the facility. It has security in place so that it can't be tampered with past closing. 
 
-
-
+### Set up Windows Server and Active Directory 
+>Note: This part is based off of Mark's documentation, which can be found [here](https://github.com/markheadley87/Esports-Space-Setup-Guide/wiki/General-Documentation-of-the-E%E2%80%90Sports-Space-Domain-Setup). 
