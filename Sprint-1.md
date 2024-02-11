@@ -17,4 +17,13 @@ The goal of this first sprint was to redo our project after budget cuts made our
   * Install AD
   * Create test user
 
-# 
+## Completed Objectives
+### Find a New Project
+Due to large budget cuts, we were told that we could no longer do our original project. This meant we had to very quickly figure out what we were doing and immediately start working on it. Since our original project was based around making the eSports facility management more streamlined, we stayed on that track when thinking of ideas. Mark came up with the idea of setting up a Windows server on a PC and creating a domain to put all of the computers on. That way, each student could have their own account, and the risks of settings being changed and accounts being left logged in would be obsolete. It would also make it easier for accounts to be managed. We decided on this and went forward with getting approval.
+
+### Get Approval
+
+
+
+
+
