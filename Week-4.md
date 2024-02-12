@@ -18,3 +18,9 @@ Mark set up all of the administrator passwords but we were told that one of the 
 * Remember to change the default passwords
 * Make sure teams have proper access to everything so it doesn't interfere with games/scrims
 * Probably not best to set half of the PCs up with the domain instead of a few or all of them
+
+## Thoughts/Ideas That may Impact the Next Week of Work on the Project
+* Still in need of a bot for the Discord before pushing to the rest of the eSports teams
+* We probably still need more group policies in place
+  * Should probably have someone try to get past the group policies
+* Need to define who has specific permissions (should coaches have more perms, who should have complete admin control, etc.)
