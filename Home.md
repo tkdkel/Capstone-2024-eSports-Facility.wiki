@@ -6,6 +6,7 @@ Welcome to the Wiki for the second semester of my Capstone project, which is don
 * [[Sprint 1]]  
 * [[Capstone Implementation Weekly Reflections]]  
 * [[References]]  
+* [[Sprint 2]]  
 
 ## Project Info
 >Due to budget cuts, we had to completely redo our Capstone project. Our original plan can be found [here](https://github.com/tkdkel/CCC-410ITS-F23/wiki/Design-Project-2). Following the theme of streamlining the eSports Facility, we've decided on hosting a Windows Server to serve as an "administrator" PC. This would allow for control over the other computers in the facility as well as Group Policies and extra monitoring.
