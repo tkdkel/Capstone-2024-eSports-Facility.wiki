@@ -1,5 +1,5 @@
 # Deliverable Statement
-The goal of this first sprint was to redo our project after budget cuts made our initial project not possible. This goal was updated to getting a Windows server and setting up a domain to join the eSports facility PCs for better management. 
+The purpose of this sprint is to improve upon our previously implemented group policies and controls, as well as troubleshoot any problems that have come up. During this sprint, we will also begin to work on making thorough documentation for facility managers to use.
 
 # Project Information
 * [Sprint milestone](https://github.com/tkdkel/CCC-410ITS-F23/milestone/5)
