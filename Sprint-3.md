@@ -7,16 +7,21 @@ The purpose of this sprint is to improve upon our previously implemented group p
 * [[References]]  
 
 # Objectives
-* Figure out a new project
-* Get project approval from advisor and client
-* Find a PC to use as a server
-  * Figure out where PC will be stored when project is finished
-* Set up Windows server and Active Directory
-  * Get networking information
-  * Get Windows server from Champ Support
-  * Prep Windows server
-  * Install AD
-  * Create test user
+* Gathering feedback
+  * Ask teams how accounts have been working and if there have been issues
+  * See what else they may want implemented
+  * Figure out if anything is too restricting or causing gameplay issues
+* Implement feedback
+  * Fix any issues that may have popped up
+  * Try to implement anything that teams may want to try out
+* Repeat feedback process (if necessary)
+* Research more group policies
+  * Look into group policies/restrictions specifically to manage graphics card settings (contrast, gamma, etc.)
+  * Try to find ways to restrict Steam downloads since the passwords can be bypassed (issue with Steam as a whole, may not be much we can do about it)
+* Start documentation
+  * Create drafts of documentation for the facility managers
+    * Includes how to access the server, how to add a new user, and what parts of the server they need to understand
+  * Create an FAQ and Known Issues section of the Wiki
 
 # Documentation
 ### Beginning Documentation
