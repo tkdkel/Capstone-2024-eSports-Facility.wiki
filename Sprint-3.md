@@ -19,3 +19,5 @@ The purpose of this sprint is to improve upon our previously implemented group p
   * Create test user
 
 # Documentation
+### Beginning Documentation
+Documentation has been started and will be kept on my GitHub page for the facility managers to use as a reference. This repository for this page can be found [here](https://github.com/tkdkel/Facility-Manager-Guides).
