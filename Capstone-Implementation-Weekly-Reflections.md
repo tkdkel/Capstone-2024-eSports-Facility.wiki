@@ -5,3 +5,6 @@ These are my weekly reflections for my project. These will include a summary of 
 * **[[Week 2]]**  
 * **[[Week 3]]**  
 * **[[Week 4]]**
+
+<ins>Sprint 3</ins>
+* **[[Week 8]]**  
