@@ -37,3 +37,11 @@
 * [Week 10](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-10)  
 
 </details>
+
+<details><summary><strong>[[References]]</strong></summary>
+
+* [References (Sprint 1)](https://github.com/tkdkel/CCC-412ITS-S24/wiki/References#references-as-of-sprint-1)  
+
+* [References (Sprint 3)](https://github.com/tkdkel/CCC-412ITS-S24/wiki/References#references-as-of-sprint-3)  
+
+</details>
