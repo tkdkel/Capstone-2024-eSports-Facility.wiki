@@ -1,5 +1,4 @@
 <details><summary><strong>[[Sprint 1]]</strong></summary>
-<br>
 
 * [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#deliverable-statement)  
 
@@ -12,7 +11,6 @@
 </details>
 
 <details><summary><strong>[[Sprint 3]]</strong></summary>
-<br>
 
 * [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#deliverable-statement)  
 
