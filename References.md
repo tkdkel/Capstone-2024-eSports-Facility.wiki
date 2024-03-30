@@ -9,3 +9,9 @@
 | | Information about Windows 2022 Server and the recent updates on it |
 | 4 | dknappettmsft. “Get Started with Windows Server.” Get Started with Windows Server, Microsoft, 19 Sept. 2022, https://learn.microsoft.com/en-us/windows-server/get-started/get-started-with-windows-server. |
 | | The basics of a Windows Server and how to start setting it up |
+
+## References as of Sprint 3
+| Num. | Citation |
+| ------------- | ------------- | 
+| 1 | cit |
+| | desc |
