@@ -21,3 +21,19 @@
 * [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#documentation)  
 
 </details>
+
+<details><summary><strong>[[Capstone Implementation Weekly Reflections]]</strong></summary>
+
+* [Week 2](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-2)  
+
+* [Week 3](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-3)  
+
+* [Week 4](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-4)  
+
+* [Week 8](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-8)  
+
+* [Week 9](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-9)  
+
+* [Week 10](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-10)  
+
+</details>
