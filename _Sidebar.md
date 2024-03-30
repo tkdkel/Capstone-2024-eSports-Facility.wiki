@@ -1,4 +1,4 @@
-<details><summary><h3>Sprint 3</h3></summary>
+<details><summary><h3>[[Sprint 3]]</h3></summary>
 <br>
 
 [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#deliverable-statement)  
