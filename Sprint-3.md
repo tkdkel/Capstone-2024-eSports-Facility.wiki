@@ -38,4 +38,4 @@ The purpose of this sprint is to improve upon our previously implemented group p
 
 # Documentation
 ### Beginning Documentation
-Documentation has been started and will be kept on my GitHub page for the facility managers to use as a reference. This repository for this page can be found [here](https://github.com/tkdkel/Facility-Manager-Guides).
+Documentation has been started and will be kept on my GitHub page for the facility managers to use as a reference. This repository for this page can be found [here](https://github.com/tkdkel/Facility-Manager-Guides). The documentation for how to create a user account, as well as connecting to the server and general management is being worked on. All documentation will be finalized in Sprint 4. I am also currently working on an encrypted document that will contain all of the passwords that facility managers will need. This will be uploaded as a password-protected document into Google Drive and the password will only be shared to current facility managers. The password will also be changed every semester _or_ any time a facility manager stops working. 
