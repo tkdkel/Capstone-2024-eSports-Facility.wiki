@@ -11,8 +11,6 @@
 
 </details>
 
-
-
 <details><summary><h3>[[Sprint 3]]</h3></summary>
 <br>
 
