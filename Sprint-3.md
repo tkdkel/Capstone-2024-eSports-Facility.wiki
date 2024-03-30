@@ -22,6 +22,19 @@ The purpose of this sprint is to improve upon our previously implemented group p
   * Create drafts of documentation for the facility managers
     * Includes how to access the server, how to add a new user, and what parts of the server they need to understand
   * Create an FAQ and Known Issues section of the Wiki
+* Locking Down Steam
+  * Install AppLocker on one of the computers
+  * Test it on Steam downloads
+  * See how it would affect other functions and if there would be any issues with it
+  * See if it can properly block people from downloading games without the admin password
+* Hardening the Server
+  * Look into possible ways to safeguard the server
+    * Needs to be out of reach to almost everyone
+    * Needs some sort of failsafe/redundancy if anything were to happen
+* Changing Steam Account Folder Location
+  * Research how Steam organizes folders and what it stores after the user is logged out
+    * See if anyone else has successfully moved account folders into a different directory
+    * If so, figure out how it was done and repeat the process for the server
 
 # Documentation
 ### Beginning Documentation
