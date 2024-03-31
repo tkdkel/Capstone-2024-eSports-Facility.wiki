@@ -13,5 +13,13 @@
 ## References as of Sprint 3
 | Num. | Citation |
 | ------------- | ------------- | 
-| 1 | cit |
-| | desc |
+| 1 | grizzlyadoms. “How to Install/Manage Steam on a Computer Lab?” Reddit, 2018, https://www.reddit.com/r/Steam/comments/9ood80/how_to_installmanage_steam_on_a_computer_lab_im/. |
+| | Reddit post that somewhat goes into the issue we're having with Steam. Solutions are minimal |
+| 2 | jsuther1974. AppLocker - Windows Security. 3 Jan. 2024, https://learn.microsoft.com/en-us/windows/security/application-security/application-control/windows-defender-application-control/applocker/applocker-overview. |
+| | AppLocker documentation, which could be useful if we use it to restrict Steam |
+| 3 | destroyfish. “How to Block/Prevent Game Installation on Standard Users, Windows 11?” Spiceworks, Sept. 2023, https://community.spiceworks.com/t/how-to-block-prevent-game-installation-on-standard-users-windows-11/959610. |
+| | Another blog post asking for help with blocking game installations on Windows 11. We're running Windows 10 on the PCs, but it's still a useful resource |
+| 4 | Murphy, Danny. “Important Group Policy Settings & Best Practices to Prevent Security Breaches.” Lepide Blog: A Guide to IT Security, Compliance and IT Operations, 1 Dec. 2019, https://www.lepide.com/blog/top-10-most-important-group-policy-settings-for-preventing-security-breaches/. |
+| | Generally important group policies that will likely be put in place during Sprint 4 |
+| 5 | Stormscourge. “How to Prevent Two Steam Accounts on Same PC from Seeing Each Other’s Libraries :: Help and Tips.” Steam, 17 Aug. 2021, https://steamcommunity.com/discussions/forum/1/3047235309974760057/. |
+| | Another issue we are having with Steam is users being able to see each other's folders. It's a total pain to try to separate them and probably not worth the hassle |
