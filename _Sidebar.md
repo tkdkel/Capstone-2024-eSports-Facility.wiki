@@ -22,6 +22,18 @@
 
 </details>
 
+<details><summary><strong>[[Sprint 4]]</strong></summary>
+
+* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#deliverable-statement)  
+
+* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#project-information)  
+
+* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#objectives)  
+
+* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#documentation)  
+
+</details>
+
 <details><summary><strong>[[Capstone Implementation Weekly Reflections]]</strong></summary>
 
 * [Week 2](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Week-2)  
