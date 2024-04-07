@@ -5,6 +5,7 @@ Welcome to the Wiki for the second semester of my Capstone project, which is don
 
 * [[Sprint 1]]    
 * [[Sprint 3]]  
+* [[Sprint 4]]  
 * [[Capstone Implementation Weekly Reflections]]  
 * [[References]]
 * [Project Board](https://github.com/users/tkdkel/projects/3)
