@@ -4,7 +4,7 @@ The point of this final sprint is to finish up the remaining documentation, clea
 # Project Information
 * [Sprint milestone](https://github.com/tkdkel/CCC-410ITS-F23/milestone/6)
 * [Project board](https://github.com/users/tkdkel/projects/3)
-* [References](EnvironmentalAd143. “What Are Your Favorite Group Policies to Add to Business Environment?” Reddit, 18 Aug. 2022, https://www.reddit.com/r/sysadmin/comments/wrmrti/what_are_your_favorite_group_policies_to_add_to/.)  
+* [References](https://github.com/tkdkel/CCC-412ITS-S24/wiki/References#references-as-of-sprint-4)
 
 # Objectives
 * New GPO to prevent unwanted updates
