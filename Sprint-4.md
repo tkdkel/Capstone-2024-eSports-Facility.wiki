@@ -22,7 +22,7 @@ The point of this final sprint is to finish up the remaining documentation, clea
   * Make sure managers understand how to properly use the server
   * Double-check GPOs
   * Handoff server credentials to the students taking over ownership<br>
-*Handoff the project
+* Handoff the project
   * Train people we are handing project off to
   * Ensure they understand everything
   * Give domain/enterprise admin to their accounts
