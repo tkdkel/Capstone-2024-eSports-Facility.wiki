@@ -10,18 +10,18 @@ The point of this final sprint is to finish up the remaining documentation, clea
 * New GPO to prevent unwanted updates
   * Restrict normal users from updating Windows
   * Restrict facility managers from updating to Windows 11
-    * Only enterprise/domain admins should be able to update to Windows 11
+    * Only enterprise/domain admins should be able to update to Windows 11<br>
 * Finalize documentation
   * Finish user creation guide
   * Finish FAQs section
   * Finish common issues section
   * Make a frequently used terminology list
-  * Create a video going over basics and need-to-know things about the server
+  * Create a video going over basics and need-to-know things about the server<br>
 * Finalize implementation
   * Ensure documentation is complete and error-free
   * Make sure managers understand how to properly use the server
   * Double-check GPOs
-  * Handoff server credentials to the students taking over ownership
+  * Handoff server credentials to the students taking over ownership<br>
 *Handoff the project
   * Train people we are handing project off to
   * Ensure they understand everything
