@@ -1,4 +1,4 @@
-<details><summary><strong>[[Sprint 1]]</strong></summary>
+<details><summary><strong>[[Sprint 1: Project (Re)Design and Server Setup]]</strong></summary>
 
 * [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#deliverable-statement)  
 
