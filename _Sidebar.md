@@ -22,7 +22,7 @@
 
 </details>
 
-<details><summary><strong>[[Sprint 4]]</strong></summary>
+<details><summary><strong>[[Sprint 4: Finalization]]</strong></summary>
 
 * [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#deliverable-statement)  
 
