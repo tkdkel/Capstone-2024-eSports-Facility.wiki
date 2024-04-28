@@ -10,7 +10,7 @@
 
 </details>
 
-<details><summary><strong>[[Sprint 3]]</strong></summary>
+<details><summary><strong>[[Sprint 3: Windows Server Improvement]]</strong></summary>
 
 * [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#deliverable-statement)  
 
