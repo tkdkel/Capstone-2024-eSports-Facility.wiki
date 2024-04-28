@@ -1,12 +1,12 @@
 <details><summary><strong>[[Sprint 1: Project (Re)Design and Server Setup]]</strong></summary>
 
-* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#deliverable-statement)  
+* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1%3A-Project-%28Re%29Design-and-Server-Setup#deliverable-statement)  
 
-* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#project-information)  
+* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1%3A-Project-%28Re%29Design-and-Server-Setup#project-information)  
 
-* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#objectives)  
+* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1%3A-Project-%28Re%29Design-and-Server-Setup#objectives)  
 
-* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1#documentation)  
+* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-1%3A-Project-%28Re%29Design-and-Server-Setup#documentation)  
 
 </details>
 
