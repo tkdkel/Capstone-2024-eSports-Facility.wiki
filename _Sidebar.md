@@ -24,13 +24,13 @@
 
 <details><summary><strong>[[Sprint 4: Finalization]]</strong></summary>
 
-* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#deliverable-statement)  
+* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4%3A-Finalization#deliverable-statement)  
 
-* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#project-information)  
+* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4%3A-Finalization#project-information)  
 
-* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#objectives)  
+* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4%3A-Finalization#objectives)  
 
-* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4#documentation)  
+* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-4%3A-Finalization#documentation)  
 
 </details>
 
