@@ -5,7 +5,7 @@ Welcome to the Wiki for the second semester of my Capstone project, which is don
 
 * [[Sprint 1: Project (Re)Design and Server Setup]]    
 * [[Sprint 3: Windows Server Improvement]]  
-* [[Sprint 4]]  
+* [[Sprint 4: Finalization]]  
 * [[Capstone Implementation Weekly Reflections]]  
 * [[References]]
 * [Project Board](https://github.com/users/tkdkel/projects/3)
