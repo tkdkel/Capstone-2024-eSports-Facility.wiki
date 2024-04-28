@@ -12,13 +12,13 @@
 
 <details><summary><strong>[[Sprint 3: Windows Server Improvement]]</strong></summary>
 
-* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#deliverable-statement)  
+* [Deliverable Statement](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3%3A-Windows-Server-Improvement#deliverable-statement)  
 
-* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#project-information)  
+* [Project Information](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3%3A-Windows-Server-Improvement#project-information)  
 
-* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#objectives)  
+* [Objectives](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3%3A-Windows-Server-Improvement#objectives)  
 
-* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3#documentation)  
+* [Documentation](https://github.com/tkdkel/CCC-412ITS-S24/wiki/Sprint-3%3A-Windows-Server-Improvement#documentation)  
 
 </details>
 
